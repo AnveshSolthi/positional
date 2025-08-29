@@ -1,0 +1,287 @@
+.main_container{
+  width:100%;
+}
+.nav-container{
+  width: 100%; 
+  display: inline-block;
+  background-color: rgb(248, 246, 246);
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 1;
+}
+
+.aaaa{
+  display: inline-block;
+  top: 0px;
+  left: 0px;
+  justify-content: center;
+}
+
+.aaaa p{
+  font-size: 18px;
+  font-style:initial;
+  letter-spacing: 2px;
+  }
+
+.aaaa b{
+  font-weight: bold;
+
+}  
+  
+.bbbb {
+  display: inline-block;
+  padding-left: 1100px;
+  left: 0px;
+  top: 0px;
+  font: optional; 
+}  
+
+
+.bbbb a{
+  display: inline-block;
+  color:black;
+  margin-left:20px;
+  font-size: 16px;
+  justify-content: center;
+}
+.bbbb a:hover{
+  color:grey;
+}
+
+.img{
+  width:100%;
+}
+.cccc img{
+  width:100%;
+  position:relative;
+}
+.cccc p{
+  position:absolute;
+  top: 420px;
+  left: 620px;
+  font-size: 30px;
+  color:rgb(11, 0, 0);
+  /* background-color: rgba(13, 4, 4, 0.864); */
+} 
+.cccc>p1{
+  background-color: black;
+  color: white;
+  position:absolute;
+  top: 450px;
+  left: 620px;
+  font-size: 30px;
+  /* color:rgb(11, 0, 0); */
+}
+.cc #cc{
+  font-size: 24px;
+  letter-spacing: 2px;
+  padding-left: 55px;
+  top:428px;
+}
+.dddd{
+  font-size: 30px;
+}
+
+.sub_container{
+  width:100%;
+  position: relative;
+  display: inline-block;
+  padding-left: 12px;
+  /* gap: 1px;  */
+}
+.eeee{
+  width: 24%;
+  display: inline-block;
+}
+
+.eeee img{
+  width:350px;
+  
+ 
+}
+.eeee>p{
+ position:absolute;
+ background-color: rgba(8, 8, 8, 0.953);
+ top:-17px;
+ left:12px;
+ color: white;
+}
+.ffff{
+  width: 24%;
+  display: inline-block;
+}
+
+.ffff img{
+  width:350px;
+}
+
+.ffff>p{
+  position:absolute;
+  background-color: rgba(8, 8, 8, 0.953);
+  top:-16px;
+  left: 377px;
+  color: white;
+}
+
+.gggg{
+  width: 24%;
+  display: inline-block;
+}
+
+.gggg img{
+  width:350px;
+}
+
+.gggg>p{
+  position:absolute;
+  background-color: rgba(8, 8, 8, 0.953);
+  top:-17px;
+  left: 739px;
+  color: white;
+}
+
+.hhhh{
+  width: 24%;
+  display: inline-block;
+}
+
+.hhhh img{
+  width:350px;
+}
+
+.hhhh>p{
+  position:absolute;
+  background-color: rgba(8, 8, 8, 0.953);
+  top:-17px;
+  left: 1102px;
+  color: white;
+} 
+
+.iiii p{
+  font-size: 19px;
+}
+
+.sub-2{
+  width:100%;
+  position: relative;
+  display: inline-block;
+  padding-left: 12px;
+}
+
+.jjjj{
+ width: 24%;
+ display: inline-block;
+}
+.jjjj img{
+  width:350px;
+}
+.jjjj h4{
+  color: darkolivegreen;
+}
+.jjjj p{
+  font-size: 18px;
+} 
+.a1{
+  width: 350px;
+  font-size: 17px;
+  border: none;
+} 
+.a1:hover{
+  background-color: rgba(128, 128, 128, 0.789);
+} 
+
+
+.kkkk{
+ width: 24%;
+ display: inline-block;
+}
+.kkkk img{
+  width: 350px;
+}
+.kkkk h4{
+  color: darkolivegreen;
+}
+.kkkk p{
+  font-size: 18px;
+} 
+.a2{
+  width: 350px;
+  font-size: 17px;
+  border: none;
+}  
+.a2:hover{
+  background-color: rgba(128, 128, 128, 0.789);
+} 
+
+
+.zzz{
+  width: 24%;
+  display: inline-block;
+  
+}
+.zzz img{
+  width: 350px;
+}
+.zzz h4{
+  color: darkolivegreen;
+}
+.zzz p{
+  font-size: 18px;
+} 
+.a3{
+  width: 350px;
+  font-size: 17px;
+  border: none;
+}  
+.a3:hover{
+  background-color: rgba(128, 128, 128, 0.789);
+} 
+
+
+
+.llll{
+ width: 24%;
+ display: inline-block;
+}
+.llll img{
+  width: 350px;
+}
+
+.llll h4{
+  color: darkolivegreen;
+}
+.llll p{
+  font-size: 18px;
+} 
+.a4{
+  width: 350px;
+  font-size: 17px;
+  border: none;
+}  
+.a4:hover{
+  background-color: rgba(128, 128, 128, 0.789);
+} 
+
+input[type="text"] {
+      padding: 15px 10px; 
+      font-size: 16px;     
+}
+.nnnn>button{
+  background-color: black;
+  color: white;
+  padding: 15px;
+}
+.nnnn>button:hover{
+  background-color: dimgrey;
+  color: white;
+}
+.last{
+  background-color: black;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+
